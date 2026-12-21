@@ -11,7 +11,7 @@ and one `comm.outbound` action ticket before this service receives a request.
 ## Architecture
 
 - Stateless, DB-less, and internal-only. Amalit-server reaches it at
-  `http://hadrontool-resend:8080`; it needs no public route.
+  `http://amatool-resend:8080`; it needs no public route.
 - Hadron-blind: no platform identity, authorization, or data lookup lives here.
 - Fixed upstream: requests can reach only `https://api.resend.com/emails`.
 - Org-owned credentials: amalit-server normally sends one organization's
