@@ -5,7 +5,7 @@ import { runOperation } from '../ops/index.js';
 import type { ResendDeps } from '../resend.js';
 
 const TOKEN = 'test-service-token';
-const PROVIDER = { apiKey: 're_secret', from: 'Hadron Agent <agent@example.com>' };
+const PROVIDER = { apiKey: 're_secret', from: 'Amalit Agent <agent@example.com>' };
 const INLINE = { apiKey: 're_org_secret', from: 'Acme Agent <agent@acme.example>' };
 const EMAIL = {
   to: 'person@example.net',
@@ -52,7 +52,7 @@ describe('auth and discovery', () => {
   it('/info advertises the effective provider state', async () => {
     const configured = await request(appWith(fakeDeps())).get('/info').set('authorization', `Bearer ${TOKEN}`).expect(200);
     expect(configured.body).toMatchObject({
-      name: 'hadrontool-resend',
+      name: 'amatool-resend',
       operations: ['send-email', 'get-domain-status'],
       stateless: true,
       platformProviderConfigured: true,

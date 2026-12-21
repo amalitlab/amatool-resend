@@ -1,7 +1,7 @@
 {
-  "name": "@hadron/hadrontool-resend",
+  "name": "@amalit/amatool-resend",
   "version": "0.1.0",
-  "description": "Hadron Resend tool — stateless microservice that sends email via Resend on behalf of already-authorized hadron-server requests.",
+  "description": "Amalit Resend tool — stateless microservice that sends email via Resend on behalf of already-authorized amalit-server requests.",
   "type": "module",
   "main": "dist/index.js",
   "engines": {
