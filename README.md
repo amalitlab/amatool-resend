@@ -1,20 +1,20 @@
-# hadrontool-resend
+# amatool-resend
 
-Stateless email-sending capability tool for the [Hadron](https://hadronmemory.com)
+Stateless email-sending capability tool for the [Amalit](https://us.amalit.ai)
 platform. It gives headless LLM runs a governed way to send one plain-text
 email through Resend.
 
-Hadron-server remains the front door. It enforces the run policy
+Amalit-server remains the front door. It enforces the run policy
 (`tool.hadron_send_email`), daily app and organization quotas (`email.send`),
 and one `comm.outbound` action ticket before this service receives a request.
 
 ## Architecture
 
-- Stateless, DB-less, and internal-only. Hadron-server reaches it at
+- Stateless, DB-less, and internal-only. Amalit-server reaches it at
   `http://hadrontool-resend:8080`; it needs no public route.
 - Hadron-blind: no platform identity, authorization, or data lookup lives here.
 - Fixed upstream: requests can reach only `https://api.resend.com/emails`.
-- Org-owned credentials: hadron-server normally sends one organization's
+- Org-owned credentials: amalit-server normally sends one organization's
   encrypted-at-rest API key and fixed sender inline for that request. The
   sidecar never persists either value.
 - Optional platform fallback: `RESEND_API_KEY` + `RESEND_FROM` provide a
@@ -77,9 +77,9 @@ triggers verification or sends mail. The error catalog is the same as above.
 | `PORT` | no | Defaults to 8080 |
 
 Inline credentials are all-or-nothing and take precedence over the platform
-account. Hadron-server chooses them from the run organization; model-authored
+account. Amalit-server chooses them from the run organization; model-authored
 tool arguments never contain credentials. Any platform fallback must use a
-dedicated key and sending subdomain, separate from Hadron login mail.
+dedicated key and sending subdomain, separate from Amalit login mail.
 
 ## Development
 

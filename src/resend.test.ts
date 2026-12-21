@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { RESEND_EMAILS_URL, SEND_TIMEOUT_MS, sendEmail, type ResendDeps } from './resend.js';
 
-const PROVIDER = { apiKey: 're_secret', from: 'Hadron Agent <agent@example.com>' };
+const PROVIDER = { apiKey: 're_secret', from: 'Amalit Agent <agent@example.com>' };
 const MESSAGE = {
   to: 'person@example.net',
   subject: 'Deploy finished',

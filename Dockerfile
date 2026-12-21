@@ -1,8 +1,8 @@
-# hadrontool-resend — stateless email-sending capability tool (Resend).
+# amatool-resend — stateless email-sending capability tool (Resend).
 #
 # Built by Komodo from this repo's `main`, pushed to GHCR, deployed on the
 # `komodo_default` network as an INTERNAL-ONLY service: no Traefik router, no
-# public DNS. hadron-server reaches it by container name at
+# public DNS. amalit-server reaches it by container name at
 # http://hadrontool-resend:8080. Secrets are injected at runtime by Doppler
 # (`doppler run --`), matching the other services — Komodo sets only
 # DOPPLER_TOKEN.

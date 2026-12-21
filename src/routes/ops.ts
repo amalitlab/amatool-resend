@@ -2,7 +2,7 @@
  * Operations plane — POST /ops/<operation> (internal, bearer-gated).
  *
  * Every response is JSON. Errors use the typed catalog (src/errors.ts) —
- * hadron-server's resendToolClient passes the `error` code through verbatim.
+ * amalit-server's resendToolClient passes the `error` code through verbatim.
  * The tool keeps no idempotency ledger: it forwards the caller's key to
  * Resend's provider-managed idempotency and never retries a send itself.
  */

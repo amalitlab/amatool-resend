@@ -1,4 +1,4 @@
-/** Stable public error catalog consumed by hadron-server. */
+/** Stable public error catalog consumed by amalit-server. */
 export abstract class ResendToolError extends Error {
   abstract readonly code: string;
   abstract readonly httpStatus: number;

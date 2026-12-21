@@ -36,7 +36,7 @@ export function createApp(options: AppOptions = {}): Express {
 
   app.get('/info', auth, (_req, res) => {
     res.json({
-      name: 'hadrontool-resend',
+      name: 'amatool-resend',
       version: VERSION,
       operations: Object.keys(OPERATIONS),
       stateless: true,
